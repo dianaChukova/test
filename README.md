@@ -1,3 +1,21 @@
+Запуск: npm run start
+Запуск теста: npm run test
+Результат теста:
+Watch Usage: Press w to show more.
+ PASS  src/App.test.js
+  √ renders learn react link (21 ms)
+  ParamEditor
+    √ должен отображать все поля параметров (127 ms)
+    √ getModel должен возвращать корректную структуру после изменений (55 ms)
+    √ должен корректно инициализироваться значениями из model.paramValues (24 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       4 passed, 4 total
+Snapshots:   0 total
+Time:        7.425 s
+Ran all test suites.
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +86,4 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
